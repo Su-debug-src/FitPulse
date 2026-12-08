@@ -1,0 +1,30 @@
+# Dependencies (frontend and backend)
+node_modules/
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Frontend build output and caches
+dist/
+build/
+.vite/
+
+# Local MongoDB data
+.demo-db/
+
+# Test output
+coverage/
+
+# Hosting tools
+.netlify/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Keep package.json and package-lock.json committed.
