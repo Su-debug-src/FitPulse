@@ -1,0 +1,255 @@
+[
+  {
+    "name": "Barbell Bench Press",
+    "muscleGroup": "Chest",
+    "equipment": "Barbell + bench",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Lie on a flat bench with your feet flat on the floor, keep your back flat on the bench.",
+      "Grasp the bar a little wider than shoulder width apart.",
+      "Raise the barbell above your body and move it over the middle of your chest, this is your starting position.",
+      "Lower the bar down so it just touches your chest.",
+      "Raise the bar till your arms are fully extended and your elbows are locked.",
+      "Return to starting position."
+    ],
+    "diagramKey": "bench-press",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/bench-press.md"
+  },
+  {
+    "name": "Incline Dumbbell Press",
+    "muscleGroup": "Chest",
+    "equipment": "Dumbbells + bench",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Lie on an incline bench which has been set to an incline of 45 degrees.",
+      "Start with the dumbbells at shoulder height, your arms wide and elbows pointing down to the floor.",
+      "Grasp the dumbbells with a grip so your palms face each other.",
+      "Raise your arms up over your chest bringing the dumbbells closer together as they meet over your chest, as if you were clapping.",
+      "Slowly return the dumbbells to starting position."
+    ],
+    "diagramKey": "dumbbell-incline-bench-press",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/dumbbell-incline-bench-press.md"
+  },
+  {
+    "name": "Dumbbell Shoulder Press",
+    "muscleGroup": "Shoulders",
+    "equipment": "Dumbbells + bench",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Sitting on a bench, with your abs drawn in grasp a dumbbell in each hand, with your palms facing forward.",
+      "Begin with your arms at the height of your shoulders.",
+      "Extend your arms and raise the dumbbells up above your head.",
+      "At the top of the movement, bring your arms closer together.",
+      "Pause for a moment and then in a controlled movement lower the dumbbells to the starting position.",
+      "Repeat"
+    ],
+    "diagramKey": "dumbbell-shoulder-press",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/dumbbell-shoulder-press.md"
+  },
+  {
+    "name": "Dumbbell Lateral Raise",
+    "muscleGroup": "Shoulders",
+    "equipment": "Dumbbells",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Grasp a dumbbell in each hand, palms facing inward towards your body and the dumbbells at your sides.",
+      "Standing with your feet shoulder with apart, draw your abs in and bend your knees slightly.",
+      "While keeping your torso still, raise the your arms up to the sides keeping your arms straight with a slight bend in the elbows.",
+      "Raise your arms up until in line with your shoulders, your palms should face the floor.",
+      "Hold the position for a moment then in a controlled movement lower your arms to the starting position.",
+      "Repeat"
+    ],
+    "diagramKey": "lateral-dumbbell-raises",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/lateral-dumbbell-raises.md"
+  },
+  {
+    "name": "Push-up",
+    "muscleGroup": "Chest",
+    "equipment": "Bodyweight",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Start with a basic push up, lay face down on the floor, or a mat; with your feet together curled slightly so you rise onto the ball of your feet.",
+      "Place you hands shoulder width apart on the either side of your chest.",
+      "Draw your abs in.",
+      "Inhale as you raise your body up till your arms are straight.",
+      "Keep your head and neck level with your body (don\u2019t look up or down) and don\u2019t allow your back to rise or fall.",
+      "Exhale out as you lower your body back to the ground.",
+      "Repeat."
+    ],
+    "diagramKey": "push-ups",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/push-ups.md"
+  },
+  {
+    "name": "Pull-up",
+    "muscleGroup": "Back",
+    "equipment": "Pull-up bar",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Grab the pull-up bar with the palms facing forward using the prescribed grip.",
+      "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
+      "Pull your torso up until the bar touches your upper chest by drawing the shoulders and the upper arms down and back. Exhale as you perform this portion of the movement.",
+      "After a second on the contracted position, start to inhale and slowly lower your torso back to the starting position when your arms are fully extended and the lats are fully stretched.",
+      "Repeat this motion.",
+      "<h3>\u00a0Tip</h3>",
+      "Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar."
+    ],
+    "diagramKey": "pull-ups",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/pull-ups.md"
+  },
+  {
+    "name": "Seated Cable Row",
+    "muscleGroup": "Back",
+    "equipment": "Cable machine",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Sit at a low pulley machine with your feet resting against the footrests and your knees slightly bent.",
+      "With your abs drawn in and your back straight lean forward slightly to grasp the pulleys with an overhand grip (palms face downwards).",
+      "Slowly bring the pulleys back towards your abs while sitting upright, keep your elbows in close to your chest.",
+      "Pause for a moment then return slowly return the pulleys to the starting position.",
+      "Repeat."
+    ],
+    "diagramKey": "seated-cable-rows",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/seated-cable-rows.md"
+  },
+  {
+    "name": "Lat Pulldown",
+    "muscleGroup": "Back",
+    "equipment": "Cable machine",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Sit at a cable pull down machine fitted with a wide bar.",
+      "Grasp the bar with a wide overhand grip (palms facing forward) .",
+      "With your abs drawn in and back straight pull the bar down to your upper chest.",
+      "Pause for a moment and then return the bar to the starting position.",
+      "Repeat."
+    ],
+    "diagramKey": "wide-grip-lat-pull-down",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/wide-grip-lat-pull-down.md"
+  },
+  {
+    "name": "Dumbbell Biceps Curl",
+    "muscleGroup": "Arms",
+    "equipment": "Dumbbells",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Stand with our feet shoulder width apart, your knees slightly bent and your abs drawn in.",
+      "Grasp a dumbbell in each hand with your palms facing up.",
+      "Extend your arms so they are at the sides of your body.",
+      "Keeping your elbows, locked lift your arms to your chest so that your forearms touch your biceps.",
+      "In a slow controlled manner, lower your arms to the starting position.",
+      "Note: Do not swing your body as you perform this exercise."
+    ],
+    "diagramKey": "biceps-curl-with-dumbbell",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/biceps-curl-with-dumbbell.md"
+  },
+  {
+    "name": "Triceps Dip",
+    "muscleGroup": "Arms",
+    "equipment": "Parallel bars",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Grasp a set of parallel bars and push yourself up to the starting position.",
+      "Keeping your elbows close to your body, lower yourself down until your triceps are parallel to the floor.",
+      "Slowly raise yourself back to the starting position.",
+      "Note:\u00a0Keep your abs drawn in and your body straight during this exercise."
+    ],
+    "diagramKey": "tricep-dips-using-body-weight",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/tricep-dips-using-body-weight.md"
+  },
+  {
+    "name": "Barbell Back Squat",
+    "muscleGroup": "Legs",
+    "equipment": "Barbell + rack",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "This is an exercise for leg strengthening, mainly the quadriceps.",
+      "Lifting a barbell off of a weight rack, position it on your shoulders.",
+      "Place your feet slightly wider than shoulder width apart with your knees and toes pointed slightly outward.",
+      "Drawing your abs in descend slowly by bending at the knees and hips as if you are sitting down (squatting).",
+      "Lower yourself as far as you can control without letting your body shift towards your toes (this will cause you to loose balance).",
+      "Pause in the downward position and slowly return upright to the starting position."
+    ],
+    "diagramKey": "barbell-squat",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/barbell-squat.md"
+  },
+  {
+    "name": "Barbell Deadlift",
+    "muscleGroup": "Legs",
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Stand with your feet shoulder width apart so that your feet are under the bar.",
+      "Keeping your back straight bend at the waist, allow some bend in your knees.",
+      "Grasp the par with an overhand grip approximately 16 inches apart.",
+      "Straighten your back as you hold the bar at arm\u2019s length.",
+      "Bend over again lowering the bar to just above the floor."
+    ],
+    "diagramKey": "barbell-dead-lifts",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/barbell-dead-lifts.md"
+  },
+  {
+    "name": "Leg Press",
+    "muscleGroup": "Legs",
+    "equipment": "Leg press machine",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Along with the Squat, this exercise is crucial for building and strengthening the legs.",
+      "Adjust the seat of the machine so that your feet comfortably reach the crosspiece with a slight bend in your knees.",
+      "To begin, press your feet forward at a shoulder width stance and release the safety locks.",
+      "Slowly lower the weight towards your body, keeping your abs drawn in and your knees moving in the same direction as your feet to a 90 degree angle.",
+      "Do not lock your knees or bounce the weight."
+    ],
+    "diagramKey": "leg-press",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/leg-press.md"
+  },
+  {
+    "name": "Romanian Deadlift",
+    "muscleGroup": "Legs",
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Place a barbell in front of your feet on the ground.",
+      "Grasp the barbell with a grip a bit wider than shoulder width apart.",
+      "Bend your knees slightly, keeping your hips and back straight.",
+      "Lift the bar straight up concentrating on using your hips as you stand.",
+      "Stand with the bar resting against your thighs.",
+      "Lower the bar to the floor with a slight bend in your knees flexing your hips back for stability."
+    ],
+    "diagramKey": "romanian-dead-lift",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/romanian-dead-lift.md"
+  },
+  {
+    "name": "Crunch",
+    "muscleGroup": "Core",
+    "equipment": "Mat",
+    "difficulty": "Beginner",
+    "instructions": [
+      "This is the most common abdominal exercise and possibly the most often improperly performed. Here is how to perform it correctly.",
+      "Lie on your back with your feet up on a bench and your knees bent at a 90 degree angle.",
+      "Place your hands across your chest or on either side of your head (over your ears).",
+      "Raise your head, shoulders and chest off the floor and towards your knees, crunching your abs.",
+      "Hold the position for a moment and then lower to the starting position.",
+      "Note: Keep your hips straight and your lower back against the floor during this exercise."
+    ],
+    "diagramKey": "crunches",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/crunches.md"
+  },
+  {
+    "name": "Bicycle Crunch",
+    "muscleGroup": "Core",
+    "equipment": "Mat",
+    "difficulty": "Beginner",
+    "instructions": [
+      "This exercise works your abs by raising your arms to meet your legs. The movements are similar to riding a bike.",
+      "Lie on your back on a mat.",
+      "Place your hands on either side of your head (over your ears).",
+      "Raise your legs up, bending your knees and keeping your calves parallel to the floor.",
+      "Bring your left arm elbow up to meet your right knee, as if riding a bike.",
+      "Repeat with your right elbow and left knee.",
+      "Continue alternating sides.",
+      "Note: Move your arms across your chest, squeezing your abs as you move."
+    ],
+    "diagramKey": "air-bike",
+    "sourceUrl": "https://github.com/everkinetic/data/blob/main/dist/md/air-bike.md"
+  }
+]
